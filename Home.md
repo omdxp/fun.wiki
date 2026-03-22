@@ -1,1 +1,1 @@
-Welcome to the fun wiki!
+[Reference](https://github.com/omdxp/fun/wiki/Fun-Language-Reference)
