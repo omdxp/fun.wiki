@@ -1,1 +1,1 @@
-[Reference](https://github.com/omdxp/fun/wiki/Fun-Language-Reference)
+Check https://omdxp.github.io/fun/
